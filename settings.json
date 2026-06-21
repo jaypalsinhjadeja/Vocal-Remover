@@ -1,0 +1,7 @@
+{
+    "output_dir": "D:\\Vocal Remover\\outputs",
+    "cache_dir": "D:\\Vocal Remover\\cache",
+    "models_dir": "D:\\Vocal Remover\\models",
+    "default_format": "wav",
+    "default_quality": "max"
+}
